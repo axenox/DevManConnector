@@ -1,5 +1,14 @@
 {
     "name": "axenox/devmanconnector",
+    "license": [
+        "GPL-3.0+",
+        "proprietary"
+    ],
+    "support": {
+        "source": "https://github.com/axenox/DevManConnector",
+        "docs": "https://github.com/axenox/DevManConnector/blob/master/Docs",
+        "issues": "https://github.com/axenox/DevManConnector/issues"
+    },
     "require": {
         "exface/core": "^1.0"
     },
