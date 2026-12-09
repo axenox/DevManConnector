@@ -63,7 +63,7 @@
         {
             "_EXPORT_SUMMARY": "DevMan MCP Server v1.0",
             "CREATED_ON": "2026-12-01 13:36:51",
-            "MODIFIED_ON": "2026-12-01 16:24:09",
+            "MODIFIED_ON": "2026-12-09 13:31:08",
             "CREATED_BY_USER": "0x31000000000000000000000000000000",
             "MODIFIED_BY_USER": "0x31000000000000000000000000000000",
             "UID": "0x11f1a1f6e1db40fca1f6025041000001",
@@ -76,8 +76,9 @@
             "ENABLED_FLAG": 1,
             "INSTRUCTIONS": [
                 "// Multiline text delimited by `\n`",
-                "Read and write DevMan tickets.",
-                ""
+                "# DevMan MCP Server",
+                "",
+                "Allows to read and write tickets and to read related master data via OpenAPI"
             ]
         }
     ],
