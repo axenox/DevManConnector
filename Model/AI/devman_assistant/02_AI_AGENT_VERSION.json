@@ -1,0 +1,121 @@
+{
+    "object_alias": "axenox.GenAI.AI_AGENT_VERSION",
+    "columns": [
+        {
+            "name": "_EXPORT_SUMMARY",
+            "hidden": true,
+            "attribute_alias": "LABEL"
+        },
+        {
+            "name": "CREATED_ON",
+            "attribute_alias": "CREATED_ON"
+        },
+        {
+            "name": "MODIFIED_ON",
+            "attribute_alias": "MODIFIED_ON"
+        },
+        {
+            "name": "CREATED_BY_USER",
+            "attribute_alias": "CREATED_BY_USER"
+        },
+        {
+            "name": "MODIFIED_BY_USER",
+            "attribute_alias": "MODIFIED_BY_USER"
+        },
+        {
+            "name": "UID",
+            "attribute_alias": "UID"
+        },
+        {
+            "name": "PROTOTYPE_CLASS",
+            "attribute_alias": "PROTOTYPE_CLASS"
+        },
+        {
+            "name": "DATA_CONNECTION_DEFAULT",
+            "attribute_alias": "DATA_CONNECTION_DEFAULT"
+        },
+        {
+            "name": "CONFIG_UXON",
+            "attribute_alias": "CONFIG_UXON"
+        },
+        {
+            "name": "VERSION",
+            "attribute_alias": "VERSION"
+        },
+        {
+            "name": "DESCRIPTION",
+            "attribute_alias": "DESCRIPTION"
+        },
+        {
+            "name": "AI_AGENT",
+            "attribute_alias": "AI_AGENT"
+        },
+        {
+            "name": "ENABLED_FLAG",
+            "attribute_alias": "ENABLED_FLAG"
+        },
+        {
+            "name": "INSTRUCTIONS",
+            "attribute_alias": "INSTRUCTIONS"
+        }
+    ],
+    "rows": [
+        {
+            "_EXPORT_SUMMARY": "DevMan Assistant v1.0",
+            "CREATED_ON": "2026-11-30 19:47:17",
+            "MODIFIED_ON": "2026-11-30 19:50:50",
+            "CREATED_BY_USER": "0x31000000000000000000000000000000",
+            "MODIFIED_BY_USER": "0x31000000000000000000000000000000",
+            "UID": "0x11f1bcc8773a0e3abcc8025041000001",
+            "PROTOTYPE_CLASS": "axenox/genai/AI/Agents/GenericAssistant.php",
+            "DATA_CONNECTION_DEFAULT": null,
+            "CONFIG_UXON": {
+                "concepts": {
+                    "introduction": {
+                        "alias": "axenox.GenAI.AppDocsConcept",
+                        "depth": 0,
+                        "app_alias": "exface.Core",
+                        "starting_page": "Getting_started/introduction.md"
+                    }
+                }
+            },
+            "VERSION": "1.0",
+            "DESCRIPTION": "",
+            "AI_AGENT": "0x11f185577734df8c8557025041000001",
+            "ENABLED_FLAG": 1,
+            "INSTRUCTIONS": [
+                "// Multiline text delimited by `\n`",
+                "You work in a team of developers and app designers, that implements business app with the help of the ExFace No-Code Platform (also known as Power UI for its enterprise edition). You help team members to work with tickets on an integrated collaboration platform called DevMan. You can access DevMan via web API.",
+                "",
+                "## The platform",
+                "",
+                "\\[#introduction#]"
+            ]
+        }
+    ],
+    "totals_rows": [],
+    "filters": {
+        "operator": "AND",
+        "base_object_alias": "axenox.GenAI.AI_AGENT_VERSION",
+        "conditions": [
+            {
+                "expression": "AI_AGENT__APP",
+                "comparator": "=",
+                "value": "0x11f1a5e9113ce018a5e9025041000001",
+                "object_alias": "axenox.GenAI.AI_AGENT_VERSION"
+            }
+        ]
+    },
+    "rows_limit": null,
+    "rows_offset": 0,
+    "sorters": [
+        {
+            "attribute_alias": "CREATED_ON",
+            "direction": "ASC"
+        },
+        {
+            "attribute_alias": "UID",
+            "direction": "ASC"
+        }
+    ]
+}
